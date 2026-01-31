@@ -1,5 +1,5 @@
 <div align="center">
-  <picture>
+  <a href="https://imvictor.dev/"><picture>
   <!-- Dark mode -->
   <source
     media="(prefers-color-scheme: dark)"
@@ -16,7 +16,7 @@
     alt="Victor Hofstetter logo"
     height="72"
   />
-</picture>
+</picture></a>
 
   
   <h1>Hi, I'm Victor 👋</h1>
